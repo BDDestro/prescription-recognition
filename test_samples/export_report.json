@@ -1,0 +1,12 @@
+{
+  "source_csv": "C:\\Users\\destr\\Downloads\\Doctor’s Handwritten Prescription BD dataset\\Testing\\testing_labels.csv",
+  "source_image_folder": "C:\\Users\\destr\\Downloads\\Doctor’s Handwritten Prescription BD dataset\\Testing\\testing_words",
+  "labels_json": "C:\\Users\\destr\\OneDrive\\文件\\Default Project\\prescription_recognition\\model\\prescription_cnn_labels.json",
+  "number_of_model_classes": 78,
+  "number_of_images_exported": 156,
+  "images_per_class_requested": 2,
+  "classes_with_no_test_image": [],
+  "csv_labels_not_in_model_labels": [],
+  "missing_image_files": [],
+  "note": "Images are copied unchanged from the held-out Testing split. Use manifest.csv as ground truth."
+}

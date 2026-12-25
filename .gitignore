@@ -1,0 +1,17 @@
+# Virtual environment and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Never commit private Streamlit secrets
+.streamlit/secrets.toml
+
+# Downloaded reports (the app builds PDFs in memory; this is only a safety net)
+*.pdf

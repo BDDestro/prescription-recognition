@@ -1,0 +1,79 @@
+﻿class_index,medicine_name,tested,correct,incorrect,accuracy_percent,predictions,status
+0,Ace,2,2,0,100.0,Ace x2,available
+1,Aceta,2,2,0,100.0,Aceta x2,available
+2,Alatrol,2,1,1,50.0,"Alatrol x1, Amodis x1",available
+3,Amodis,2,2,0,100.0,Amodis x2,available
+4,Atrizin,2,2,0,100.0,Atrizin x2,available
+5,Axodin,2,2,0,100.0,Axodin x2,available
+6,Az,2,1,1,50.0,"Diflu x1, Az x1",available
+7,Azithrocin,2,2,0,100.0,Azithrocin x2,available
+8,Azyth,2,2,0,100.0,Azyth x2,available
+9,Bacaid,2,2,0,100.0,Bacaid x2,available
+10,Backtone,2,1,1,50.0,"Backtone x1, Baclofen x1",available
+11,Baclofen,2,2,0,100.0,Baclofen x2,available
+12,Baclon,2,2,0,100.0,Baclon x2,available
+13,Bacmax,2,2,0,100.0,Bacmax x2,available
+14,Beklo,2,0,2,0.0,"Ace x1, Aceta x1",available
+15,Bicozin,2,2,0,100.0,Bicozin x2,available
+16,Canazole,2,1,1,50.0,"Canazole x1, Maxpro x1",available
+17,Candinil,2,2,0,100.0,Candinil x2,available
+18,Cetisoft,2,2,0,100.0,Cetisoft x2,available
+19,Conaz,2,2,0,100.0,Conaz x2,available
+20,Dancel,2,2,0,100.0,Dancel x2,available
+21,Denixil,2,2,0,100.0,Denixil x2,available
+22,Diflu,2,1,1,50.0,"Diflu x1, Rozith x1",available
+23,Dinafex,2,0,2,0.0,"Disopan x1, Fixal x1",available
+24,Disopan,2,1,1,50.0,"Bacmax x1, Disopan x1",available
+25,Esonix,2,1,1,50.0,"Exium x1, Esonix x1",available
+26,Esoral,2,1,1,50.0,"Fixal x1, Esoral x1",available
+27,Etizin,2,2,0,100.0,Etizin x2,available
+28,Exium,2,1,1,50.0,"Exium x1, Nexum x1",available
+29,Fenadin,2,0,2,0.0,"Disopan x1, Fexo x1",available
+30,Fexo,2,1,1,50.0,"Fexo x1, Nexcap x1",available
+31,Fexofast,2,2,0,100.0,Fexofast x2,available
+32,Filmet,2,2,0,100.0,Filmet x2,available
+33,Fixal,2,1,1,50.0,"Fixal x1, Fenadin x1",available
+34,Flamyd,2,2,0,100.0,Flamyd x2,available
+35,Flexibac,2,0,2,0.0,"Flexilax x1, Trilock x1",available
+36,Flexilax,2,2,0,100.0,Flexilax x2,available
+37,Flugal,2,2,0,100.0,Flugal x2,available
+38,Ketocon,2,2,0,100.0,Ketocon x2,available
+39,Ketoral,2,1,1,50.0,"Ketoral x1, Nizoder x1",available
+40,Ketotab,2,2,0,100.0,Ketotab x2,available
+41,Ketozol,2,2,0,100.0,Ketozol x2,available
+42,Leptic,2,2,0,100.0,Leptic x2,available
+43,Lucan-R,2,2,0,100.0,Lucan-R x2,available
+44,Lumona,2,1,1,50.0,"Lumona x1, Nexum x1",available
+45,M-Kast,2,2,0,100.0,M-Kast x2,available
+46,Maxima,2,2,0,100.0,Maxima x2,available
+47,Maxpro,2,1,1,50.0,"Napa Extend x1, Maxpro x1",available
+48,Metro,2,2,0,100.0,Metro x2,available
+49,Metsina,2,1,1,50.0,"Maxima x1, Metsina x1",available
+50,Monas,2,2,0,100.0,Monas x2,available
+51,Montair,2,1,1,50.0,"Montair x1, Maxpro x1",available
+52,Montene,2,1,1,50.0,"Montene x1, Bacaid x1",available
+53,Montex,2,1,1,50.0,"Metro x1, Montex x1",available
+54,Napa,2,2,0,100.0,Napa x2,available
+55,Napa Extend,2,2,0,100.0,Napa Extend x2,available
+56,Nexcap,2,1,1,50.0,"Nexcap x1, Maxpro x1",available
+57,Nexum,2,1,1,50.0,"Maxima x1, Nexum x1",available
+58,Nidazyl,2,0,2,0.0,Nizoder x2,available
+59,Nizoder,2,2,0,100.0,Nizoder x2,available
+60,Odmon,2,1,1,50.0,"Monas x1, Odmon x1",available
+61,Omastin,2,2,0,100.0,Omastin x2,available
+62,Opton,2,2,0,100.0,Opton x2,available
+63,Progut,2,1,1,50.0,"Progut x1, Flugal x1",available
+64,Provair,2,1,1,50.0,"Vifas x1, Provair x1",available
+65,Renova,2,0,2,0.0,"Maxpro x1, Fenadin x1",available
+66,Rhinil,2,2,0,100.0,Rhinil x2,available
+67,Ritch,2,0,2,0.0,Rozith x2,available
+68,Rivotril,2,2,0,100.0,Rivotril x2,available
+69,Romycin,2,0,2,0.0,"Maxima x1, Omastin x1",available
+70,Rozith,2,2,0,100.0,Rozith x2,available
+71,Sergel,2,1,1,50.0,"Sergel x1, Beklo x1",available
+72,Tamen,2,1,1,50.0,"Tamen x1, Odmon x1",available
+73,Telfast,2,2,0,100.0,Telfast x2,available
+74,Tridosil,2,1,1,50.0,"Tridosil x1, Trilock x1",available
+75,Trilock,2,0,2,0.0,"Cetisoft x1, Ketocon x1",available
+76,Vifas,2,0,2,0.0,Diflu x2,available
+77,Zithrin,2,1,1,50.0,"Zithrin x1, Amodis x1",available

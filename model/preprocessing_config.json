@@ -1,0 +1,81 @@
+{
+  "config_version": 1,
+  "image_size": {
+    "height": 192,
+    "width": 192
+  },
+  "input_shape": [
+    192,
+    192,
+    1
+  ],
+  "channels": 1,
+  "color_mode": "grayscale",
+  "decoding": "Read raw file bytes, then cv2.imdecode(..., cv2.IMREAD_GRAYSCALE); Unicode-safe on Windows.",
+  "grayscale_conversion": "OpenCV IMREAD_GRAYSCALE. Alpha channels are ignored; every image with an alpha channel in this dataset is fully opaque (alpha = 255 everywhere).",
+  "resizing": {
+    "method": "aspect_preserving_letterbox",
+    "scale": "min(image_size / source_width, image_size / source_height)",
+    "resized_width": "max(1, round(source_width * scale))",
+    "resized_height": "max(1, round(source_height * scale))",
+    "interpolation": "cv2.INTER_AREA if scale < 1.0 else cv2.INTER_CUBIC; no resize call if already exact size",
+    "preserves_aspect_ratio": true,
+    "stretches_image": false
+  },
+  "padding": {
+    "method": "centered_constant",
+    "position": "center",
+    "fill_value_uint8": 0,
+    "fill_value_after_normalization": 0.0,
+    "offset_formula": {
+      "top": "(image_size - resized_height) // 2",
+      "left": "(image_size - resized_width) // 2"
+    }
+  },
+  "normalization": {
+    "operation": "divide_by_255.0",
+    "output_dtype": "float32",
+    "range": [
+      0.0,
+      1.0
+    ]
+  },
+  "binary_thresholding": false,
+  "denoising_or_clahe_at_inference": false,
+  "augmentation": {
+    "enabled_for": "Training split only; validation and test are never augmented",
+    "rotation": {
+      "factor": 0.025,
+      "max_abs_degrees": 9.0,
+      "fill_mode": "constant",
+      "fill_value": 0.0
+    },
+    "translation": {
+      "height_factor": 0.04,
+      "width_factor": 0.04,
+      "max_abs_fraction_of_size": 0.04,
+      "fill_mode": "constant",
+      "fill_value": 0.0
+    },
+    "zoom": {
+      "height_factor": 0.08,
+      "width_factor": 0.08,
+      "range": "zoom out 8% to zoom in 8%",
+      "fill_mode": "constant",
+      "fill_value": 0.0
+    },
+    "brightness": {
+      "factor": 0.08,
+      "range": "additive delta in [-0.08, +0.08] after normalization"
+    },
+    "horizontal_flip": false,
+    "notes": "Small, handwriting-preserving perturbations only. No flips, shears, elastic warps, or cutouts."
+  },
+  "label_mapping_file": "labels.json",
+  "notes": [
+    "Use this exact function for training, validation, testing, and single-image inference.",
+    "The same preprocessing is applied to all three splits.",
+    "Batch axis comes first when calling the model: (N, 192, 192, 1).",
+    "x = np.asarray(model(x_batch, training=False))[0] gives the 78 softmax probabilities."
+  ]
+}

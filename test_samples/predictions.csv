@@ -1,0 +1,157 @@
+﻿image_path,true_label,predicted_label,confidence,correct,true_class_index,predicted_class_index,top3,top3_correct,generic_name
+images/Ace/Ace_01.png,Ace,Ace,73.88,yes,0,0,Ace 73.88% | Az 14.01% | Fexo 9.92%,yes,Paracetamol
+images/Ace/Ace_02.png,Ace,Ace,84.52,yes,0,0,Ace 84.52% | Az 7.49% | Fexo 3.21%,yes,Paracetamol
+images/Aceta/Aceta_01.png,Aceta,Aceta,96.49,yes,1,1,Aceta 96.49% | Ritch 1.60% | Ace 0.36%,yes,Paracetamol
+images/Aceta/Aceta_02.png,Aceta,Aceta,48.52,yes,1,1,Aceta 48.52% | Telfast 18.76% | Beklo 8.24%,yes,Paracetamol
+images/Alatrol/Alatrol_01.png,Alatrol,Alatrol,68.67,yes,2,2,Alatrol 68.67% | Amodis 18.66% | Montene 6.16%,yes,Cetirizine Hydrochloride
+images/Alatrol/Alatrol_02.png,Alatrol,Amodis,17.81,no,2,3,Amodis 17.81% | Bacaid 14.13% | Ketocon 12.00%,no,Cetirizine Hydrochloride
+images/Amodis/Amodis_01.png,Amodis,Amodis,89.64,yes,3,3,Amodis 89.64% | Alatrol 3.06% | Montene 1.90%,yes,Metronidazole
+images/Amodis/Amodis_02.png,Amodis,Amodis,64.73,yes,3,3,Amodis 64.73% | Alatrol 9.32% | Metro 6.49%,yes,Metronidazole
+images/Atrizin/Atrizin_01.png,Atrizin,Atrizin,51.65,yes,4,4,Atrizin 51.65% | Zithrin 22.15% | Axodin 15.04%,yes,Cetirizine Hydrochloride
+images/Atrizin/Atrizin_02.png,Atrizin,Atrizin,82.29,yes,4,4,Atrizin 82.29% | Zithrin 10.11% | Axodin 3.30%,yes,Cetirizine Hydrochloride
+images/Axodin/Axodin_01.png,Axodin,Axodin,27.91,yes,5,5,Axodin 27.91% | Atrizin 8.49% | Omastin 7.30%,yes,Fexofenadine Hydrochloride
+images/Axodin/Axodin_02.png,Axodin,Axodin,36.86,yes,5,5,Axodin 36.86% | Provair 15.27% | Omastin 11.74%,yes,Fexofenadine Hydrochloride
+images/Az/Az_01.png,Az,Diflu,49.48,no,6,22,Diflu 49.48% | Azyth 17.98% | Fixal 12.87%,no,Azithromycin Dihydrate
+images/Az/Az_02.png,Az,Az,86.40,yes,6,6,Az 86.40% | Fexo 10.38% | Ace 2.51%,yes,Azithromycin Dihydrate
+images/Azithrocin/Azithrocin_01.png,Azithrocin,Azithrocin,72.75,yes,7,7,Azithrocin 72.75% | Tridosil 10.02% | Trilock 8.89%,yes,Azithromycin Dihydrate
+images/Azithrocin/Azithrocin_02.png,Azithrocin,Azithrocin,65.56,yes,7,7,Azithrocin 65.56% | Provair 12.02% | Candinil 8.00%,yes,Azithromycin Dihydrate
+images/Azyth/Azyth_01.png,Azyth,Azyth,87.34,yes,8,8,Azyth 87.34% | Filmet 4.16% | Leptic 2.75%,yes,Azithromycin Dihydrate
+images/Azyth/Azyth_02.png,Azyth,Azyth,74.63,yes,8,8,Azyth 74.63% | Diflu 11.63% | Flugal 9.39%,yes,Azithromycin Dihydrate
+images/Bacaid/Bacaid_01.png,Bacaid,Bacaid,92.79,yes,9,9,Bacaid 92.79% | Beklo 5.31% | Ritch 0.87%,yes,Baclofen
+images/Bacaid/Bacaid_02.png,Bacaid,Bacaid,89.07,yes,9,9,Bacaid 89.07% | Beklo 8.76% | Ketocon 0.64%,yes,Baclofen
+images/Backtone/Backtone_01.png,Backtone,Backtone,66.78,yes,10,10,Backtone 66.78% | Montene 14.52% | Baclofen 7.55%,yes,Baclofen
+images/Backtone/Backtone_02.png,Backtone,Baclofen,50.26,no,10,11,Baclofen 50.26% | Backtone 47.25% | Flexibac 0.65%,yes,Baclofen
+images/Baclofen/Baclofen_01.png,Baclofen,Baclofen,53.72,yes,11,11,Baclofen 53.72% | Flexibac 22.60% | Cetisoft 7.58%,yes,Baclofen
+images/Baclofen/Baclofen_02.png,Baclofen,Baclofen,60.19,yes,11,11,Baclofen 60.19% | Bacaid 13.47% | Ketocon 12.55%,yes,Baclofen
+images/Baclon/Baclon_01.png,Baclon,Baclon,25.53,yes,12,12,Baclon 25.53% | Canazole 16.74% | Esoral 13.96%,yes,Baclofen
+images/Baclon/Baclon_02.png,Baclon,Baclon,92.35,yes,12,12,Baclon 92.35% | Lucan-R 2.23% | Backtone 1.43%,yes,Baclofen
+images/Bacmax/Bacmax_01.png,Bacmax,Bacmax,94.97,yes,13,13,Bacmax 94.97% | Canazole 1.69% | Maxpro 0.83%,yes,Baclofen
+images/Bacmax/Bacmax_02.png,Bacmax,Bacmax,76.97,yes,13,13,Bacmax 76.97% | Maxpro 11.92% | Nexcap 6.88%,yes,Baclofen
+images/Beklo/Beklo_01.png,Beklo,Ace,30.01,no,14,0,Ace 30.01% | Leptic 16.83% | Azyth 9.88%,no,Baclofen
+images/Beklo/Beklo_02.png,Beklo,Aceta,59.00,no,14,1,Aceta 59.00% | Ace 13.76% | Beklo 7.23%,yes,Baclofen
+images/Bicozin/Bicozin_01.png,Bicozin,Bicozin,69.86,yes,15,15,Bicozin 69.86% | Rozith 20.79% | Dinafex 2.85%,yes,Vitamin B Complex + Zinc
+images/Bicozin/Bicozin_02.png,Bicozin,Bicozin,91.94,yes,15,15,Bicozin 91.94% | Dinafex 2.62% | Rozith 1.90%,yes,Vitamin B Complex + Zinc
+images/Canazole/Canazole_01.png,Canazole,Canazole,45.09,yes,16,16,Canazole 45.09% | Renova 11.20% | Ketocon 10.04%,yes,Fluconazole
+images/Canazole/Canazole_02.png,Canazole,Maxpro,42.29,no,16,47,Maxpro 42.29% | Canazole 30.79% | Baclofen 8.24%,yes,Fluconazole
+images/Candinil/Candinil_01.png,Candinil,Candinil,74.53,yes,17,17,Candinil 74.53% | Rivotril 11.39% | Fenadin 5.58%,yes,Fluconazole
+images/Candinil/Candinil_02.png,Candinil,Candinil,46.88,yes,17,17,Candinil 46.88% | Denixil 16.12% | Bacaid 7.50%,yes,Fluconazole
+images/Cetisoft/Cetisoft_01.png,Cetisoft,Cetisoft,83.82,yes,18,18,Cetisoft 83.82% | Telfast 12.86% | Flugal 1.43%,yes,Cetirizine Hydrochloride
+images/Cetisoft/Cetisoft_02.png,Cetisoft,Cetisoft,84.06,yes,18,18,Cetisoft 84.06% | Telfast 7.52% | Flexibac 2.72%,yes,Cetirizine Hydrochloride
+images/Conaz/Conaz_01.png,Conaz,Conaz,82.89,yes,19,19,Conaz 82.89% | Esoral 6.94% | Sergel 4.41%,yes,Fluconazole
+images/Conaz/Conaz_02.png,Conaz,Conaz,94.48,yes,19,19,Conaz 94.48% | Esoral 2.44% | Renova 0.87%,yes,Fluconazole
+images/Dancel/Dancel_01.png,Dancel,Dancel,36.72,yes,20,20,Dancel 36.72% | Esoral 27.94% | Sergel 10.40%,yes,Ketoconazole (Shampoo)
+images/Dancel/Dancel_02.png,Dancel,Dancel,90.00,yes,20,20,Dancel 90.00% | Ketocon 4.51% | Napa 1.28%,yes,Ketoconazole (Shampoo)
+images/Denixil/Denixil_01.png,Denixil,Denixil,69.32,yes,21,21,Denixil 69.32% | Candinil 10.94% | Rivotril 9.88%,yes,Clonazepam
+images/Denixil/Denixil_02.png,Denixil,Denixil,32.48,yes,21,21,Denixil 32.48% | Rivotril 16.99% | Atrizin 16.59%,yes,Clonazepam
+images/Diflu/Diflu_01.png,Diflu,Diflu,89.44,yes,22,22,Diflu 89.44% | Flugal 6.50% | Vifas 2.05%,yes,Fluconazole
+images/Diflu/Diflu_02.png,Diflu,Rozith,38.37,no,22,70,Rozith 38.37% | Ritch 23.34% | Fixal 13.80%,no,Fluconazole
+images/Dinafex/Dinafex_01.png,Dinafex,Disopan,46.46,no,23,24,Disopan 46.46% | Romycin 19.79% | Rivotril 6.77%,no,Fexofenadine Hydrochloride
+images/Dinafex/Dinafex_02.png,Dinafex,Fixal,33.35,no,23,33,Fixal 33.35% | Fexo 17.89% | Exium 16.53%,no,Fexofenadine Hydrochloride
+images/Disopan/Disopan_01.png,Disopan,Bacmax,57.31,no,24,13,Bacmax 57.31% | Maxpro 34.13% | Montex 2.17%,no,Clonazepam
+images/Disopan/Disopan_02.png,Disopan,Disopan,64.61,yes,24,24,Disopan 64.61% | Dinafex 12.18% | Esonix 5.71%,yes,Clonazepam
+images/Esonix/Esonix_01.png,Esonix,Exium,65.55,no,25,28,Exium 65.55% | Esonix 30.56% | Bicozin 2.29%,yes,Esomeprazole
+images/Esonix/Esonix_02.png,Esonix,Esonix,86.07,yes,25,25,Esonix 86.07% | Renova 3.77% | Dinafex 3.36%,yes,Esomeprazole
+images/Esoral/Esoral_01.png,Esoral,Fixal,55.88,no,26,33,Fixal 55.88% | Fexo 16.57% | Sergel 16.24%,no,Esomeprazole
+images/Esoral/Esoral_02.png,Esoral,Esoral,91.99,yes,26,26,Esoral 91.99% | Sergel 2.79% | Conaz 1.95%,yes,Esomeprazole
+images/Etizin/Etizin_01.png,Etizin,Etizin,65.31,yes,27,27,Etizin 65.31% | Ritch 16.99% | Rhinil 14.45%,yes,Cetirizine Hydrochloride
+images/Etizin/Etizin_02.png,Etizin,Etizin,68.91,yes,27,27,Etizin 68.91% | Ritch 11.24% | Rhinil 4.91%,yes,Cetirizine Hydrochloride
+images/Exium/Exium_01.png,Exium,Exium,61.41,yes,28,28,Exium 61.41% | Filmet 18.35% | Fixal 16.75%,yes,Esomeprazole
+images/Exium/Exium_02.png,Exium,Nexum,54.55,no,28,57,Nexum 54.55% | Renova 21.07% | Fenadin 7.81%,no,Esomeprazole
+images/Fenadin/Fenadin_01.png,Fenadin,Disopan,35.78,no,29,24,Disopan 35.78% | Canazole 7.16% | Esoral 6.87%,no,Fexofenadine Hydrochloride
+images/Fenadin/Fenadin_02.png,Fenadin,Fexo,92.79,no,29,30,Fexo 92.79% | Fixal 2.63% | Napa 1.79%,no,Fexofenadine Hydrochloride
+images/Fexo/Fexo_01.png,Fexo,Fexo,79.81,yes,30,30,Fexo 79.81% | Conaz 8.16% | Napa 4.17%,yes,Fexofenadine Hydrochloride
+images/Fexo/Fexo_02.png,Fexo,Nexcap,57.24,no,30,56,Nexcap 57.24% | Dancel 23.35% | Ketocon 6.38%,no,Fexofenadine Hydrochloride
+images/Fexofast/Fexofast_01.png,Fexofast,Fexofast,51.78,yes,31,31,Fexofast 51.78% | Maxpro 22.26% | Ketocon 6.18%,yes,Fexofenadine Hydrochloride
+images/Fexofast/Fexofast_02.png,Fexofast,Fexofast,93.93,yes,31,31,Fexofast 93.93% | Telfast 3.27% | Cetisoft 2.05%,yes,Fexofenadine Hydrochloride
+images/Filmet/Filmet_01.png,Filmet,Filmet,90.78,yes,32,32,Filmet 90.78% | Flamyd 5.54% | Alatrol 1.09%,yes,Metronidazole
+images/Filmet/Filmet_02.png,Filmet,Filmet,32.49,yes,32,32,Filmet 32.49% | Flamyd 18.33% | Alatrol 14.12%,yes,Metronidazole
+images/Fixal/Fixal_01.png,Fixal,Fixal,64.54,yes,33,33,Fixal 64.54% | Fexo 19.48% | Etizin 4.55%,yes,Fexofenadine Hydrochloride
+images/Fixal/Fixal_02.png,Fixal,Fenadin,14.53,no,33,29,Fenadin 14.53% | Lucan-R 10.89% | Candinil 10.01%,no,Fexofenadine Hydrochloride
+images/Flamyd/Flamyd_01.png,Flamyd,Flamyd,82.78,yes,34,34,Flamyd 82.78% | Napa Extend 7.75% | Fexofast 5.52%,yes,Metronidazole
+images/Flamyd/Flamyd_02.png,Flamyd,Flamyd,77.26,yes,34,34,Flamyd 77.26% | Fexofast 15.09% | Napa Extend 5.03%,yes,Metronidazole
+images/Flexibac/Flexibac_01.png,Flexibac,Flexilax,23.46,no,35,36,Flexilax 23.46% | Flexibac 16.04% | Fenadin 13.65%,yes,Baclofen
+images/Flexibac/Flexibac_02.png,Flexibac,Trilock,45.69,no,35,75,Trilock 45.69% | Cetisoft 11.64% | Flexibac 10.91%,yes,Baclofen
+images/Flexilax/Flexilax_01.png,Flexilax,Flexilax,36.11,yes,36,36,Flexilax 36.11% | Tridosil 23.39% | Nidazyl 9.56%,yes,Baclofen
+images/Flexilax/Flexilax_02.png,Flexilax,Flexilax,85.03,yes,36,36,Flexilax 85.03% | Flexibac 11.79% | Tridosil 0.80%,yes,Baclofen
+images/Flugal/Flugal_01.png,Flugal,Flugal,97.82,yes,37,37,Flugal 97.82% | Progut 1.65% | Telfast 0.33%,yes,Fluconazole
+images/Flugal/Flugal_02.png,Flugal,Flugal,92.36,yes,37,37,Flugal 92.36% | Progut 3.78% | M-Kast 1.79%,yes,Fluconazole
+images/Ketocon/Ketocon_01.png,Ketocon,Ketocon,54.80,yes,38,38,Ketocon 54.80% | Ketoral 32.20% | Backtone 4.08%,yes,Ketoconazole (Shampoo)
+images/Ketocon/Ketocon_02.png,Ketocon,Ketocon,46.14,yes,38,38,Ketocon 46.14% | Backtone 35.71% | Baclofen 4.59%,yes,Ketoconazole (Shampoo)
+images/Ketoral/Ketoral_01.png,Ketoral,Ketoral,27.91,yes,39,39,Ketoral 27.91% | Trilock 18.14% | Nizoder 14.64%,yes,Ketoconazole (Tablet)
+images/Ketoral/Ketoral_02.png,Ketoral,Nizoder,40.03,no,39,59,Nizoder 40.03% | Ketoral 17.67% | Ketotab 16.50%,yes,Ketoconazole (Tablet)
+images/Ketotab/Ketotab_01.png,Ketotab,Ketotab,73.91,yes,40,40,Ketotab 73.91% | Ketoral 15.93% | Ketocon 6.44%,yes,Ketoconazole (Tablet)
+images/Ketotab/Ketotab_02.png,Ketotab,Ketotab,79.59,yes,40,40,Ketotab 79.59% | Ketozol 7.48% | Ketoral 7.15%,yes,Ketoconazole (Tablet)
+images/Ketozol/Ketozol_01.png,Ketozol,Ketozol,45.63,yes,41,41,Ketozol 45.63% | Beklo 18.14% | Flugal 7.78%,yes,Ketoconazole (Shampoo)
+images/Ketozol/Ketozol_02.png,Ketozol,Ketozol,34.65,yes,41,41,Ketozol 34.65% | Beklo 21.48% | Sergel 8.51%,yes,Ketoconazole (Shampoo)
+images/Leptic/Leptic_01.png,Leptic,Leptic,68.44,yes,42,42,Leptic 68.44% | Azyth 10.02% | Telfast 7.39%,yes,Clonazepam
+images/Leptic/Leptic_02.png,Leptic,Leptic,80.64,yes,42,42,Leptic 80.64% | Telfast 5.31% | Azyth 4.03%,yes,Clonazepam
+images/Lucan-R/Lucan-R_01.png,Lucan-R,Lucan-R,69.87,yes,43,43,Lucan-R 69.87% | Baclon 18.08% | Renova 7.45%,yes,Fluconazole
+images/Lucan-R/Lucan-R_02.png,Lucan-R,Lucan-R,66.24,yes,43,43,Lucan-R 66.24% | Baclon 22.91% | Renova 4.54%,yes,Fluconazole
+images/Lumona/Lumona_01.png,Lumona,Lumona,32.65,yes,44,44,Lumona 32.65% | Nexum 17.74% | Montair 11.36%,yes,Montelukast Sodium
+images/Lumona/Lumona_02.png,Lumona,Nexum,28.76,no,44,57,Nexum 28.76% | Renova 13.54% | Omastin 10.53%,no,Montelukast Sodium
+images/M-Kast/M-Kast_01.png,M-Kast,M-Kast,88.93,yes,45,45,M-Kast 88.93% | Maxpro 2.85% | Montex 2.43%,yes,Montelukast Sodium
+images/M-Kast/M-Kast_02.png,M-Kast,M-Kast,51.55,yes,45,45,M-Kast 51.55% | Ketocon 12.66% | Metro 10.19%,yes,Montelukast Sodium
+images/Maxima/Maxima_01.png,Maxima,Maxima,82.93,yes,46,46,Maxima 82.93% | Metsina 6.27% | Montair 5.65%,yes,Esomeprazole
+images/Maxima/Maxima_02.png,Maxima,Maxima,87.54,yes,46,46,Maxima 87.54% | Nexum 6.62% | Montex 2.20%,yes,Esomeprazole
+images/Maxpro/Maxpro_01.png,Maxpro,Napa Extend,22.29,no,47,55,Napa Extend 22.29% | Maxpro 20.59% | Montair 18.56%,yes,Esomeprazole
+images/Maxpro/Maxpro_02.png,Maxpro,Maxpro,55.90,yes,47,47,Maxpro 55.90% | Monas 30.40% | Montex 5.34%,yes,Esomeprazole
+images/Metro/Metro_01.png,Metro,Metro,78.28,yes,48,48,Metro 78.28% | Amodis 11.39% | Montene 4.81%,yes,Metronidazole
+images/Metro/Metro_02.png,Metro,Metro,46.59,yes,48,48,Metro 46.59% | Amodis 18.44% | Alatrol 13.31%,yes,Metronidazole
+images/Metsina/Metsina_01.png,Metsina,Maxima,31.31,no,49,46,Maxima 31.31% | Nexum 26.43% | Montair 12.80%,no,Metronidazole
+images/Metsina/Metsina_02.png,Metsina,Metsina,25.28,yes,49,49,Metsina 25.28% | Montair 17.93% | Montene 17.72%,yes,Metronidazole
+images/Monas/Monas_01.png,Monas,Monas,34.56,yes,50,50,Monas 34.56% | Napa 33.96% | Renova 14.09%,yes,Montelukast Sodium
+images/Monas/Monas_02.png,Monas,Monas,61.23,yes,50,50,Monas 61.23% | Renova 22.18% | Nexum 8.22%,yes,Montelukast Sodium
+images/Montair/Montair_01.png,Montair,Montair,64.84,yes,51,51,Montair 64.84% | Maxima 7.74% | Metsina 6.40%,yes,Montelukast Sodium
+images/Montair/Montair_02.png,Montair,Maxpro,57.27,no,51,47,Maxpro 57.27% | Nexum 31.30% | Renova 4.69%,no,Montelukast Sodium
+images/Montene/Montene_01.png,Montene,Montene,99.17,yes,52,52,Montene 99.17% | Odmon 0.18% | Amodis 0.18%,yes,Montelukast Sodium
+images/Montene/Montene_02.png,Montene,Bacaid,97.05,no,52,9,Bacaid 97.05% | Cetisoft 0.97% | Denixil 0.58%,no,Montelukast Sodium
+images/Montex/Montex_01.png,Montex,Metro,16.12,no,53,48,Metro 16.12% | Esoral 15.81% | M-Kast 15.76%,no,Montelukast Sodium
+images/Montex/Montex_02.png,Montex,Montex,95.68,yes,53,53,Montex 95.68% | Maxpro 1.65% | Maxima 1.25%,yes,Montelukast Sodium
+images/Napa/Napa_01.png,Napa,Napa,38.13,yes,54,54,Napa 38.13% | Metro 31.88% | Nexcap 12.78%,yes,Paracetamol
+images/Napa/Napa_02.png,Napa,Napa,96.46,yes,54,54,Napa 96.46% | Fexo 1.77% | Opton 1.10%,yes,Paracetamol
+images/Napa_Extend/Napa_Extend_01.png,Napa Extend,Napa Extend,96.08,yes,55,55,Napa Extend 96.08% | Montene 1.70% | Backtone 0.72%,yes,Paracetamol
+images/Napa_Extend/Napa_Extend_02.png,Napa Extend,Napa Extend,97.18,yes,55,55,Napa Extend 97.18% | Montene 1.54% | Fenadin 0.47%,yes,Paracetamol
+images/Nexcap/Nexcap_01.png,Nexcap,Nexcap,82.83,yes,56,56,Nexcap 82.83% | Maxpro 7.43% | Ketocon 2.81%,yes,Esomeprazole
+images/Nexcap/Nexcap_02.png,Nexcap,Maxpro,25.41,no,56,47,Maxpro 25.41% | Renova 14.57% | Disopan 13.81%,no,Esomeprazole
+images/Nexum/Nexum_01.png,Nexum,Maxima,51.31,no,57,46,Maxima 51.31% | Nexum 22.67% | Maxpro 12.90%,yes,Esomeprazole
+images/Nexum/Nexum_02.png,Nexum,Nexum,94.29,yes,57,57,Nexum 94.29% | Maxima 2.32% | Maxpro 1.80%,yes,Esomeprazole
+images/Nidazyl/Nidazyl_01.png,Nidazyl,Nizoder,49.98,no,58,59,Nizoder 49.98% | Nidazyl 12.77% | Ketocon 11.56%,yes,Metronidazole
+images/Nidazyl/Nidazyl_02.png,Nidazyl,Nizoder,53.04,no,58,59,Nizoder 53.04% | Nidazyl 34.57% | Trilock 1.99%,yes,Metronidazole
+images/Nizoder/Nizoder_01.png,Nizoder,Nizoder,81.08,yes,59,59,Nizoder 81.08% | Nidazyl 14.08% | Trilock 1.93%,yes,Ketoconazole (Cream)
+images/Nizoder/Nizoder_02.png,Nizoder,Nizoder,53.81,yes,59,59,Nizoder 53.81% | Nidazyl 10.34% | Bicozin 6.80%,yes,Ketoconazole (Cream)
+images/Odmon/Odmon_01.png,Odmon,Monas,40.71,no,60,50,Monas 40.71% | Montair 21.98% | Nexum 7.13%,no,Montelukast Sodium
+images/Odmon/Odmon_02.png,Odmon,Odmon,57.15,yes,60,60,Odmon 57.15% | Monas 12.20% | Montex 5.20%,yes,Montelukast Sodium
+images/Omastin/Omastin_01.png,Omastin,Omastin,50.86,yes,61,61,Omastin 50.86% | Fenadin 11.87% | Lumona 7.24%,yes,Fluconazole
+images/Omastin/Omastin_02.png,Omastin,Omastin,50.20,yes,61,61,Omastin 50.20% | Odmon 22.64% | Lumona 12.27%,yes,Fluconazole
+images/Opton/Opton_01.png,Opton,Opton,80.12,yes,62,62,Opton 80.12% | Progut 6.59% | Disopan 2.64%,yes,Esomeprazole
+images/Opton/Opton_02.png,Opton,Opton,91.76,yes,62,62,Opton 91.76% | Metro 3.17% | Az 1.33%,yes,Esomeprazole
+images/Progut/Progut_01.png,Progut,Progut,26.51,yes,63,63,Progut 26.51% | Flugal 24.66% | Telfast 11.85%,yes,Esomeprazole
+images/Progut/Progut_02.png,Progut,Flugal,26.79,no,63,37,Flugal 26.79% | Beklo 12.98% | Progut 12.28%,yes,Esomeprazole
+images/Provair/Provair_01.png,Provair,Vifas,24.93,no,64,76,Vifas 24.93% | Napa 9.57% | Progut 8.09%,no,Montelukast Sodium
+images/Provair/Provair_02.png,Provair,Provair,58.59,yes,64,64,Provair 58.59% | Axodin 10.31% | Romycin 8.61%,yes,Montelukast Sodium
+images/Renova/Renova_01.png,Renova,Maxpro,31.33,no,65,47,Maxpro 31.33% | Monas 19.91% | Odmon 15.22%,no,Paracetamol
+images/Renova/Renova_02.png,Renova,Fenadin,22.75,no,65,29,Fenadin 22.75% | Provair 6.94% | Denixil 6.88%,no,Paracetamol
+images/Rhinil/Rhinil_01.png,Rhinil,Rhinil,87.84,yes,66,66,Rhinil 87.84% | Rivotril 9.98% | Denixil 1.15%,yes,Cetirizine Hydrochloride
+images/Rhinil/Rhinil_02.png,Rhinil,Rhinil,74.33,yes,66,66,Rhinil 74.33% | Rivotril 17.03% | Denixil 4.24%,yes,Cetirizine Hydrochloride
+images/Ritch/Ritch_01.png,Ritch,Rozith,72.67,no,67,70,Rozith 72.67% | Axodin 5.59% | Etizin 5.21%,no,Fexofenadine Hydrochloride
+images/Ritch/Ritch_02.png,Ritch,Rozith,65.15,no,67,70,Rozith 65.15% | Etizin 8.90% | Rhinil 7.36%,no,Fexofenadine Hydrochloride
+images/Rivotril/Rivotril_01.png,Rivotril,Rivotril,84.99,yes,68,68,Rivotril 84.99% | Rhinil 11.30% | Atrizin 1.94%,yes,Clonazepam
+images/Rivotril/Rivotril_02.png,Rivotril,Rivotril,52.43,yes,68,68,Rivotril 52.43% | Atrizin 25.31% | Denixil 4.46%,yes,Clonazepam
+images/Romycin/Romycin_01.png,Romycin,Maxima,37.81,no,69,46,Maxima 37.81% | Montair 35.18% | Romycin 22.09%,yes,Azithromycin Dihydrate (Ophthalmic)
+images/Romycin/Romycin_02.png,Romycin,Omastin,67.49,no,69,61,Omastin 67.49% | Romycin 27.86% | Fenadin 0.90%,yes,Azithromycin Dihydrate (Ophthalmic)
+images/Rozith/Rozith_01.png,Rozith,Rozith,80.68,yes,70,70,Rozith 80.68% | Ritch 3.69% | Bicozin 2.93%,yes,Azithromycin Dihydrate
+images/Rozith/Rozith_02.png,Rozith,Rozith,53.71,yes,70,70,Rozith 53.71% | Ritch 17.53% | Diflu 9.72%,yes,Azithromycin Dihydrate
+images/Sergel/Sergel_01.png,Sergel,Sergel,61.34,yes,71,71,Sergel 61.34% | Beklo 13.22% | Fexo 12.78%,yes,Esomeprazole
+images/Sergel/Sergel_02.png,Sergel,Beklo,47.02,no,71,14,Beklo 47.02% | Sergel 29.62% | Fexo 9.06%,yes,Esomeprazole
+images/Tamen/Tamen_01.png,Tamen,Tamen,90.76,yes,72,72,Tamen 90.76% | Odmon 5.09% | Amodis 1.90%,yes,Paracetamol
+images/Tamen/Tamen_02.png,Tamen,Odmon,47.56,no,72,60,Odmon 47.56% | Tamen 42.54% | Omastin 3.30%,yes,Paracetamol
+images/Telfast/Telfast_01.png,Telfast,Telfast,58.94,yes,73,73,Telfast 58.94% | Cetisoft 27.36% | Fexofast 6.36%,yes,Fexofenadine Hydrochloride
+images/Telfast/Telfast_02.png,Telfast,Telfast,58.23,yes,73,73,Telfast 58.23% | Flugal 17.97% | Ketozol 9.43%,yes,Fexofenadine Hydrochloride
+images/Tridosil/Tridosil_01.png,Tridosil,Tridosil,75.62,yes,74,74,Tridosil 75.62% | Cetisoft 7.68% | Filmet 4.62%,yes,Azithromycin Dihydrate
+images/Tridosil/Tridosil_02.png,Tridosil,Trilock,35.03,no,74,75,Trilock 35.03% | Cetisoft 32.42% | Tridosil 11.40%,yes,Azithromycin Dihydrate
+images/Trilock/Trilock_01.png,Trilock,Cetisoft,38.00,no,75,18,Cetisoft 38.00% | Tridosil 26.32% | Telfast 10.98%,no,Montelukast Sodium
+images/Trilock/Trilock_02.png,Trilock,Ketocon,17.21,no,75,38,Ketocon 17.21% | Napa 10.12% | Fenadin 6.99%,no,Montelukast Sodium
+images/Vifas/Vifas_01.png,Vifas,Diflu,68.89,no,76,22,Diflu 68.89% | Azyth 24.59% | Flugal 2.40%,no,Fexofenadine Hydrochloride
+images/Vifas/Vifas_02.png,Vifas,Diflu,72.63,no,76,22,Diflu 72.63% | Vifas 15.35% | Azyth 6.39%,yes,Fexofenadine Hydrochloride
+images/Zithrin/Zithrin_01.png,Zithrin,Zithrin,37.47,yes,77,77,Zithrin 37.47% | Rhinil 14.93% | Etizin 12.62%,yes,Azithromycin Dihydrate
+images/Zithrin/Zithrin_02.png,Zithrin,Amodis,28.80,no,77,3,Amodis 28.80% | Zithrin 9.31% | Napa Extend 7.58%,yes,Azithromycin Dihydrate

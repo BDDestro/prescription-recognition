@@ -1,0 +1,9 @@
+[server]
+# The app enforces this limit in config.py as well; setting it here makes the
+# uploader widget show the same number to the user.
+maxUploadSize = 10
+# Don't block the first launch asking for an email address.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

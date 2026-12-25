@@ -1,0 +1,117 @@
+{
+  "total_tested": 156,
+  "correct": 109,
+  "incorrect": 47,
+  "accuracy_percent": 69.87,
+  "top3_correct": 128,
+  "top3_accuracy_percent": 82.05,
+  "confidence_percent": {
+    "min": 14.53,
+    "mean": 61.48,
+    "max": 99.17
+  },
+  "confidence_correct_mean_percent": 68.84,
+  "confidence_incorrect_mean_percent": 44.41,
+  "distinct_classes_predicted": 72,
+  "most_predicted_classes": [
+    {
+      "label": "Maxpro",
+      "count": 5
+    },
+    {
+      "label": "Rozith",
+      "count": 5
+    },
+    {
+      "label": "Nizoder",
+      "count": 5
+    },
+    {
+      "label": "Maxima",
+      "count": 5
+    },
+    {
+      "label": "Amodis",
+      "count": 4
+    },
+    {
+      "label": "Diflu",
+      "count": 4
+    },
+    {
+      "label": "Ace",
+      "count": 3
+    },
+    {
+      "label": "Aceta",
+      "count": 3
+    },
+    {
+      "label": "Bacaid",
+      "count": 3
+    },
+    {
+      "label": "Baclofen",
+      "count": 3
+    }
+  ],
+  "classes_in_labels": 78,
+  "classes_available_in_subset": 78,
+  "classes_unavailable_in_subset": [],
+  "classes_with_full_marks": [
+    "Ace",
+    "Aceta",
+    "Amodis",
+    "Atrizin",
+    "Axodin",
+    "Azithrocin",
+    "Azyth",
+    "Bacaid",
+    "Baclofen",
+    "Baclon",
+    "Bacmax",
+    "Bicozin",
+    "Candinil",
+    "Cetisoft",
+    "Conaz",
+    "Dancel",
+    "Denixil",
+    "Etizin",
+    "Fexofast",
+    "Filmet",
+    "Flamyd",
+    "Flexilax",
+    "Flugal",
+    "Ketocon",
+    "Ketotab",
+    "Ketozol",
+    "Leptic",
+    "Lucan-R",
+    "M-Kast",
+    "Maxima",
+    "Metro",
+    "Monas",
+    "Napa",
+    "Napa Extend",
+    "Nizoder",
+    "Omastin",
+    "Opton",
+    "Rhinil",
+    "Rivotril",
+    "Rozith",
+    "Telfast"
+  ],
+  "classes_with_zero_correct": [
+    "Beklo",
+    "Dinafex",
+    "Fenadin",
+    "Flexibac",
+    "Nidazyl",
+    "Renova",
+    "Ritch",
+    "Romycin",
+    "Trilock",
+    "Vifas"
+  ],
+  "chance_accuracy_percent": 1.28
+}

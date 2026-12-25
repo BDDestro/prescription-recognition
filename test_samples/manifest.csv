@@ -1,0 +1,157 @@
+﻿relative_path,medicine_name,generic_name,model_class_index,source_image,source_split
+images/Ace/Ace_01.png,Ace,Paracetamol,0,17.png,Testing
+images/Ace/Ace_02.png,Ace,Paracetamol,0,13.png,Testing
+images/Aceta/Aceta_01.png,Aceta,Paracetamol,1,3.png,Testing
+images/Aceta/Aceta_02.png,Aceta,Paracetamol,1,5.png,Testing
+images/Alatrol/Alatrol_01.png,Alatrol,Cetirizine Hydrochloride,2,27.png,Testing
+images/Alatrol/Alatrol_02.png,Alatrol,Cetirizine Hydrochloride,2,25.png,Testing
+images/Amodis/Amodis_01.png,Amodis,Metronidazole,3,37.png,Testing
+images/Amodis/Amodis_02.png,Amodis,Metronidazole,3,38.png,Testing
+images/Atrizin/Atrizin_01.png,Atrizin,Cetirizine Hydrochloride,4,49.png,Testing
+images/Atrizin/Atrizin_02.png,Atrizin,Cetirizine Hydrochloride,4,46.png,Testing
+images/Axodin/Axodin_01.png,Axodin,Fexofenadine Hydrochloride,5,58.png,Testing
+images/Axodin/Axodin_02.png,Axodin,Fexofenadine Hydrochloride,5,50.png,Testing
+images/Az/Az_01.png,Az,Azithromycin Dihydrate,6,85.png,Testing
+images/Az/Az_02.png,Az,Azithromycin Dihydrate,6,87.png,Testing
+images/Azithrocin/Azithrocin_01.png,Azithrocin,Azithromycin Dihydrate,7,60.png,Testing
+images/Azithrocin/Azithrocin_02.png,Azithrocin,Azithromycin Dihydrate,7,63.png,Testing
+images/Azyth/Azyth_01.png,Azyth,Azithromycin Dihydrate,8,76.png,Testing
+images/Azyth/Azyth_02.png,Azyth,Azithromycin Dihydrate,8,70.png,Testing
+images/Bacaid/Bacaid_01.png,Bacaid,Baclofen,9,94.png,Testing
+images/Bacaid/Bacaid_02.png,Bacaid,Baclofen,9,99.png,Testing
+images/Backtone/Backtone_01.png,Backtone,Baclofen,10,102.png,Testing
+images/Backtone/Backtone_02.png,Backtone,Baclofen,10,101.png,Testing
+images/Baclofen/Baclofen_01.png,Baclofen,Baclofen,11,119.png,Testing
+images/Baclofen/Baclofen_02.png,Baclofen,Baclofen,11,110.png,Testing
+images/Baclon/Baclon_01.png,Baclon,Baclofen,12,123.png,Testing
+images/Baclon/Baclon_02.png,Baclon,Baclofen,12,124.png,Testing
+images/Bacmax/Bacmax_01.png,Bacmax,Baclofen,13,138.png,Testing
+images/Bacmax/Bacmax_02.png,Bacmax,Baclofen,13,130.png,Testing
+images/Beklo/Beklo_01.png,Beklo,Baclofen,14,143.png,Testing
+images/Beklo/Beklo_02.png,Beklo,Baclofen,14,147.png,Testing
+images/Bicozin/Bicozin_01.png,Bicozin,Vitamin B Complex + Zinc,15,153.png,Testing
+images/Bicozin/Bicozin_02.png,Bicozin,Vitamin B Complex + Zinc,15,158.png,Testing
+images/Canazole/Canazole_01.png,Canazole,Fluconazole,16,167.png,Testing
+images/Canazole/Canazole_02.png,Canazole,Fluconazole,16,169.png,Testing
+images/Candinil/Candinil_01.png,Candinil,Fluconazole,17,174.png,Testing
+images/Candinil/Candinil_02.png,Candinil,Fluconazole,17,175.png,Testing
+images/Cetisoft/Cetisoft_01.png,Cetisoft,Cetirizine Hydrochloride,18,180.png,Testing
+images/Cetisoft/Cetisoft_02.png,Cetisoft,Cetirizine Hydrochloride,18,183.png,Testing
+images/Conaz/Conaz_01.png,Conaz,Fluconazole,19,195.png,Testing
+images/Conaz/Conaz_02.png,Conaz,Fluconazole,19,190.png,Testing
+images/Dancel/Dancel_01.png,Dancel,Ketoconazole (Shampoo),20,201.png,Testing
+images/Dancel/Dancel_02.png,Dancel,Ketoconazole (Shampoo),20,202.png,Testing
+images/Denixil/Denixil_01.png,Denixil,Clonazepam,21,213.png,Testing
+images/Denixil/Denixil_02.png,Denixil,Clonazepam,21,212.png,Testing
+images/Diflu/Diflu_01.png,Diflu,Fluconazole,22,224.png,Testing
+images/Diflu/Diflu_02.png,Diflu,Fluconazole,22,225.png,Testing
+images/Dinafex/Dinafex_01.png,Dinafex,Fexofenadine Hydrochloride,23,237.png,Testing
+images/Dinafex/Dinafex_02.png,Dinafex,Fexofenadine Hydrochloride,23,231.png,Testing
+images/Disopan/Disopan_01.png,Disopan,Clonazepam,24,249.png,Testing
+images/Disopan/Disopan_02.png,Disopan,Clonazepam,24,244.png,Testing
+images/Esonix/Esonix_01.png,Esonix,Esomeprazole,25,259.png,Testing
+images/Esonix/Esonix_02.png,Esonix,Esomeprazole,25,254.png,Testing
+images/Esoral/Esoral_01.png,Esoral,Esomeprazole,26,265.png,Testing
+images/Esoral/Esoral_02.png,Esoral,Esomeprazole,26,260.png,Testing
+images/Etizin/Etizin_01.png,Etizin,Cetirizine Hydrochloride,27,278.png,Testing
+images/Etizin/Etizin_02.png,Etizin,Cetirizine Hydrochloride,27,272.png,Testing
+images/Exium/Exium_01.png,Exium,Esomeprazole,28,289.png,Testing
+images/Exium/Exium_02.png,Exium,Esomeprazole,28,285.png,Testing
+images/Fenadin/Fenadin_01.png,Fenadin,Fexofenadine Hydrochloride,29,299.png,Testing
+images/Fenadin/Fenadin_02.png,Fenadin,Fexofenadine Hydrochloride,29,291.png,Testing
+images/Fexo/Fexo_01.png,Fexo,Fexofenadine Hydrochloride,30,318.png,Testing
+images/Fexo/Fexo_02.png,Fexo,Fexofenadine Hydrochloride,30,316.png,Testing
+images/Fexofast/Fexofast_01.png,Fexofast,Fexofenadine Hydrochloride,31,305.png,Testing
+images/Fexofast/Fexofast_02.png,Fexofast,Fexofenadine Hydrochloride,31,303.png,Testing
+images/Filmet/Filmet_01.png,Filmet,Metronidazole,32,326.png,Testing
+images/Filmet/Filmet_02.png,Filmet,Metronidazole,32,324.png,Testing
+images/Fixal/Fixal_01.png,Fixal,Fexofenadine Hydrochloride,33,336.png,Testing
+images/Fixal/Fixal_02.png,Fixal,Fexofenadine Hydrochloride,33,338.png,Testing
+images/Flamyd/Flamyd_01.png,Flamyd,Metronidazole,34,347.png,Testing
+images/Flamyd/Flamyd_02.png,Flamyd,Metronidazole,34,340.png,Testing
+images/Flexibac/Flexibac_01.png,Flexibac,Baclofen,35,353.png,Testing
+images/Flexibac/Flexibac_02.png,Flexibac,Baclofen,35,355.png,Testing
+images/Flexilax/Flexilax_01.png,Flexilax,Baclofen,36,367.png,Testing
+images/Flexilax/Flexilax_02.png,Flexilax,Baclofen,36,360.png,Testing
+images/Flugal/Flugal_01.png,Flugal,Fluconazole,37,376.png,Testing
+images/Flugal/Flugal_02.png,Flugal,Fluconazole,37,373.png,Testing
+images/Ketocon/Ketocon_01.png,Ketocon,Ketoconazole (Shampoo),38,380.png,Testing
+images/Ketocon/Ketocon_02.png,Ketocon,Ketoconazole (Shampoo),38,388.png,Testing
+images/Ketoral/Ketoral_01.png,Ketoral,Ketoconazole (Tablet),39,399.png,Testing
+images/Ketoral/Ketoral_02.png,Ketoral,Ketoconazole (Tablet),39,397.png,Testing
+images/Ketotab/Ketotab_01.png,Ketotab,Ketoconazole (Tablet),40,401.png,Testing
+images/Ketotab/Ketotab_02.png,Ketotab,Ketoconazole (Tablet),40,400.png,Testing
+images/Ketozol/Ketozol_01.png,Ketozol,Ketoconazole (Shampoo),41,416.png,Testing
+images/Ketozol/Ketozol_02.png,Ketozol,Ketoconazole (Shampoo),41,415.png,Testing
+images/Leptic/Leptic_01.png,Leptic,Clonazepam,42,423.png,Testing
+images/Leptic/Leptic_02.png,Leptic,Clonazepam,42,427.png,Testing
+images/Lucan-R/Lucan-R_01.png,Lucan-R,Fluconazole,43,433.png,Testing
+images/Lucan-R/Lucan-R_02.png,Lucan-R,Fluconazole,43,432.png,Testing
+images/Lumona/Lumona_01.png,Lumona,Montelukast Sodium,44,449.png,Testing
+images/Lumona/Lumona_02.png,Lumona,Montelukast Sodium,44,448.png,Testing
+images/M-Kast/M-Kast_01.png,M-Kast,Montelukast Sodium,45,457.png,Testing
+images/M-Kast/M-Kast_02.png,M-Kast,Montelukast Sodium,45,452.png,Testing
+images/Maxima/Maxima_01.png,Maxima,Esomeprazole,46,466.png,Testing
+images/Maxima/Maxima_02.png,Maxima,Esomeprazole,46,462.png,Testing
+images/Maxpro/Maxpro_01.png,Maxpro,Esomeprazole,47,479.png,Testing
+images/Maxpro/Maxpro_02.png,Maxpro,Esomeprazole,47,476.png,Testing
+images/Metro/Metro_01.png,Metro,Metronidazole,48,485.png,Testing
+images/Metro/Metro_02.png,Metro,Metronidazole,48,488.png,Testing
+images/Metsina/Metsina_01.png,Metsina,Metronidazole,49,499.png,Testing
+images/Metsina/Metsina_02.png,Metsina,Metronidazole,49,495.png,Testing
+images/Monas/Monas_01.png,Monas,Montelukast Sodium,50,504.png,Testing
+images/Monas/Monas_02.png,Monas,Montelukast Sodium,50,501.png,Testing
+images/Montair/Montair_01.png,Montair,Montelukast Sodium,51,510.png,Testing
+images/Montair/Montair_02.png,Montair,Montelukast Sodium,51,519.png,Testing
+images/Montene/Montene_01.png,Montene,Montelukast Sodium,52,520.png,Testing
+images/Montene/Montene_02.png,Montene,Montelukast Sodium,52,524.png,Testing
+images/Montex/Montex_01.png,Montex,Montelukast Sodium,53,537.png,Testing
+images/Montex/Montex_02.png,Montex,Montelukast Sodium,53,534.png,Testing
+images/Napa/Napa_01.png,Napa,Paracetamol,54,556.png,Testing
+images/Napa/Napa_02.png,Napa,Paracetamol,54,550.png,Testing
+images/Napa_Extend/Napa_Extend_01.png,Napa Extend,Paracetamol,55,543.png,Testing
+images/Napa_Extend/Napa_Extend_02.png,Napa Extend,Paracetamol,55,548.png,Testing
+images/Nexcap/Nexcap_01.png,Nexcap,Esomeprazole,56,562.png,Testing
+images/Nexcap/Nexcap_02.png,Nexcap,Esomeprazole,56,565.png,Testing
+images/Nexum/Nexum_01.png,Nexum,Esomeprazole,57,572.png,Testing
+images/Nexum/Nexum_02.png,Nexum,Esomeprazole,57,573.png,Testing
+images/Nidazyl/Nidazyl_01.png,Nidazyl,Metronidazole,58,589.png,Testing
+images/Nidazyl/Nidazyl_02.png,Nidazyl,Metronidazole,58,583.png,Testing
+images/Nizoder/Nizoder_01.png,Nizoder,Ketoconazole (Cream),59,590.png,Testing
+images/Nizoder/Nizoder_02.png,Nizoder,Ketoconazole (Cream),59,591.png,Testing
+images/Odmon/Odmon_01.png,Odmon,Montelukast Sodium,60,605.png,Testing
+images/Odmon/Odmon_02.png,Odmon,Montelukast Sodium,60,600.png,Testing
+images/Omastin/Omastin_01.png,Omastin,Fluconazole,61,610.png,Testing
+images/Omastin/Omastin_02.png,Omastin,Fluconazole,61,613.png,Testing
+images/Opton/Opton_01.png,Opton,Esomeprazole,62,624.png,Testing
+images/Opton/Opton_02.png,Opton,Esomeprazole,62,620.png,Testing
+images/Progut/Progut_01.png,Progut,Esomeprazole,63,639.png,Testing
+images/Progut/Progut_02.png,Progut,Esomeprazole,63,637.png,Testing
+images/Provair/Provair_01.png,Provair,Montelukast Sodium,64,642.png,Testing
+images/Provair/Provair_02.png,Provair,Montelukast Sodium,64,641.png,Testing
+images/Renova/Renova_01.png,Renova,Paracetamol,65,652.png,Testing
+images/Renova/Renova_02.png,Renova,Paracetamol,65,650.png,Testing
+images/Rhinil/Rhinil_01.png,Rhinil,Cetirizine Hydrochloride,66,661.png,Testing
+images/Rhinil/Rhinil_02.png,Rhinil,Cetirizine Hydrochloride,66,668.png,Testing
+images/Ritch/Ritch_01.png,Ritch,Fexofenadine Hydrochloride,67,678.png,Testing
+images/Ritch/Ritch_02.png,Ritch,Fexofenadine Hydrochloride,67,671.png,Testing
+images/Rivotril/Rivotril_01.png,Rivotril,Clonazepam,68,684.png,Testing
+images/Rivotril/Rivotril_02.png,Rivotril,Clonazepam,68,681.png,Testing
+images/Romycin/Romycin_01.png,Romycin,Azithromycin Dihydrate (Ophthalmic),69,694.png,Testing
+images/Romycin/Romycin_02.png,Romycin,Azithromycin Dihydrate (Ophthalmic),69,698.png,Testing
+images/Rozith/Rozith_01.png,Rozith,Azithromycin Dihydrate,70,706.png,Testing
+images/Rozith/Rozith_02.png,Rozith,Azithromycin Dihydrate,70,702.png,Testing
+images/Sergel/Sergel_01.png,Sergel,Esomeprazole,71,715.png,Testing
+images/Sergel/Sergel_02.png,Sergel,Esomeprazole,71,714.png,Testing
+images/Tamen/Tamen_01.png,Tamen,Paracetamol,72,722.png,Testing
+images/Tamen/Tamen_02.png,Tamen,Paracetamol,72,726.png,Testing
+images/Telfast/Telfast_01.png,Telfast,Fexofenadine Hydrochloride,73,739.png,Testing
+images/Telfast/Telfast_02.png,Telfast,Fexofenadine Hydrochloride,73,738.png,Testing
+images/Tridosil/Tridosil_01.png,Tridosil,Azithromycin Dihydrate,74,747.png,Testing
+images/Tridosil/Tridosil_02.png,Tridosil,Azithromycin Dihydrate,74,748.png,Testing
+images/Trilock/Trilock_01.png,Trilock,Montelukast Sodium,75,753.png,Testing
+images/Trilock/Trilock_02.png,Trilock,Montelukast Sodium,75,751.png,Testing
+images/Vifas/Vifas_01.png,Vifas,Fexofenadine Hydrochloride,76,769.png,Testing
+images/Vifas/Vifas_02.png,Vifas,Fexofenadine Hydrochloride,76,760.png,Testing
+images/Zithrin/Zithrin_01.png,Zithrin,Azithromycin Dihydrate,77,775.png,Testing
+images/Zithrin/Zithrin_02.png,Zithrin,Azithromycin Dihydrate,77,770.png,Testing
